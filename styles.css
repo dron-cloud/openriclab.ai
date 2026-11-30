@@ -606,12 +606,12 @@ body {
 .featured-card p { font-size: 15px; }
 .project-story strong { font-size: 12px; }
 .project-story p { font-size: 13px; }
-.metric-row > div, .space-metrics > div { border-left-color: var(--red-500); background: #fff7f7; }
+.metric-row > div, .space-metrics > div { border-left-color: var(--red-500); background: #fdfdfd; }
 .metric-row strong, .space-metrics strong { font-size: 22px; }
 .metric-row span, .space-metrics span { font-size: 11px; }
 .card-links a { color: var(--red-500); font-size: 13px; }
 .mini-flow span, .security-chain span { font-size: 11px; }
-.space-feature { background: linear-gradient(150deg, #ffffff, #fff5f5); }
+.space-feature { background: linear-gradient(150deg, #f4f2f2, #f0eded); }
 
 .infrastructure-section,
 .publications-section,
