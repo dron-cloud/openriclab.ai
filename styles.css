@@ -585,7 +585,7 @@ body {
 .pillar-cyan .pillar-number { color: var(--red-500); }
 .pillar-icon {
   color: var(--red-500);
-  background: #fff0f0;
+  background: #faf8f8;
   font-size: 15px;
 }
 .pillar-card h3 { font-size: 29px; }
